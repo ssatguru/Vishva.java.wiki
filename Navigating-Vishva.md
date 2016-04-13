@@ -13,4 +13,8 @@ The zip file which you downloaded contains a demo world. You can start that by s
 http://localhost:8080/index.html
 ```
 
+### Moving around
+You move around in the world using your avatar. You use the standard "wasd" or arrow keys to move your avatar
+
+|w or left arrow | move left|
 
