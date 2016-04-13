@@ -123,6 +123,16 @@ if instead of "vegetation" you had created another category then that category w
 
 clicking your asset icon will add the asset to the scene.
 
+Assets are added 2m in front of you avatar.
+
+If your Babylon file had multiple assets all these assets will be added to the scene.
+
+Bounding boxes of the assets are taken into consideration to ensure that the assets do not lay on top of the avatar.
+
+If multiple "adds" are done with the avatar standing in one place then the assets might overlap each other and thus hide each other.
+
+The way assets are placed in the scene might change in the future, to allow the user to indicate where an asset should be placed.
+
 
 
 
