@@ -24,10 +24,10 @@ Lets look at each of these operations.
 | download mesh | you can download the selected mesh as a babylon file. You can then use this in a separate world if you so desire. Any changes you made to the mesh will be preserved in that file. (TODO: allow download with textures in a zip file ) |
 | clone mesh | this will create a copy of the selected mesh . The new mesh will be slightly displace from the original mesh. Th edit control will now appear on the cloned mesh. The cloned mesh is assigned a new random number as an ID|
 | delete mesh |  this will dispose off the mesh|
-| undo | this will undo any action performed using the edit control- Note it cannot undo things like delete| 
+| undo | this will undo any action performed using the edit control- in other words just move, rotate or scale. Cannot undo things like delete| 
 | redo | this will redo any action performed using the edit control|
 | switch to local /global axis | this will switch the   three edit control axis between local and global mode|
 | sensors and actuators | this allows you to add sensors and/or actuators to the mesh selected. see page on sensors and actuators for more details|
-| properties | |
+| properties | this allows you to check the transform (position,rotation,scale), material (TODO) and animation (if skeleton present) properties  of the mesh.  If the selected object has a skeleton and if that skeleton has animation ranges then this will list out those ranges and allow you to play any of them. you can play them at different speed and loop them if you so desire |
 
 
