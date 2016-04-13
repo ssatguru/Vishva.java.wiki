@@ -34,7 +34,9 @@ All your assets will go under the "assets" folder.
                    ....
 ```
 For simplicity the assets folder is just two level deep. 
+
 The first level folder are category folders
+
 The second level are asset folder. Each asset folder contains that asset's files (model,texture etc)
 
 ```
@@ -47,6 +49,7 @@ The second level are asset folder. Each asset folder contains that asset's files
                    ....
 ```
 You can add more category folders and name them whatever you want.
+
 Five category folder are special and treated differently
 ```
            assets
@@ -58,17 +61,19 @@ Five category folder are special and treated differently
 ```
 Do not delete any of these folder
 Do not add or delete anything under the primitive folder.
-You can add suitable files and folders under the other category folders
+You can add suitable files and folders under any of the other category folders
 
-Now Lets take an example to show how this is done.
-Let say you have a 3d model of a tree in a babylon file called "tree.babylon" and a diffuse texture file called
+We will cover these in a separate section (TODO)
+
+Now Lets take an example of how to add our own asset.
+
+Let say you have a 3d model of a tree in a Babylon file called "tree.babylon" and a diffuse texture file called
  "tree_diffuse.jpeg"
 
-* Create a small image file 64px by 64px for use as your asset icon. name it "tree.jpeg". This is optional but recommended.
-* Create a folder under "webapp/vishva/assets/vegetation" called  "tree" (same name as your babylon file).
-Instead of "vegetation" you can any other existing folder under assets or create a new one.
-Folder like "vegetation" are just meant for classification.
-* Add all your files under this new folder called "tree".
+* Create a small image file 64px by 64px for use as your asset icon. Name it "tree.jpeg". This is optional but recommended. This image will help you identify and select your asset under Vishva.
+* Create a folder under "vegetation" folder. Name it "tree" - same name as your Babylon file.
+Instead of "vegetation" you can any other existing category folder  or create a new one.
+* Add all your asset files under this new asset folder "tree".
 * Now open and edit the file "webapp/assets.js".
 this file describe all the assets which Vishva will make available to the user.
 this is how it looks
@@ -83,23 +88,23 @@ assets={
 	sounds:["door.mp3","forest-ambient.ogg","nature-ambiance.ogg","soft-forest-music.ogg","tractor.wav","hello.mp3"]
 }
 ```
-
+Its abasiclaly a list of category and asset folders.
 Because you added your "tree" folder under the "vegetation" folder add an entry in "vegetations" so it looks like this
 
 ```
           vegetations:["farm_tree_01","farm_stump_01","farm_rocks_01","tree1","tree"],
 ```
 
-if instead of "vegetations" you created another category then just add that one
+if instead of "vegetations" you created another category then just add the new category
 
 ```
          myCategory:["tree"]
 ```
 Save this file and your are done!
 
-Next time when you start Vishva, click "add" button in the menu and then click "vegetation". Your asset will show up in the list below. If you added a asset icon it will show up here. 
-if instead of "vegetation" you created another category then that category will show up under "add"
-clicking your asset icon will now add the asset to the scene.
+Next time when you start Vishva, click "add" button in the menu and then click "vegetation". Your asset will show up in a dialog named "vegetaion". If you added a asset icon it will show up too. 
+if instead of "vegetation" you had created another category then that category will show up under "add"
+clicking your asset icon will add the asset to the scene.
 
 
 
