@@ -2,7 +2,7 @@
 
 This is pretty straightforward - download a zip file, unzip it and you are done.
 
-You get the zip file from Vishva github site.
+You get the zip file from Vishva's github site.
 
 Link  for zip [https://github.com/ssatguru/Vishva/archive/master.zip](https://github.com/ssatguru/Vishva/archive/master.zip)
 
@@ -32,7 +32,24 @@ The webapp contains a small world. Opening “index.html” will start and displ
 
 If you have “firefox” browser go ahead and open up "index.html" using that.
 
-If you do not have a firefox browser you will have to install a simple http webserver and serve "index.html" for there.
+If you do not have a firefox browser you will have to install a simple http webserver and serve "index.html" from there.
+
+See [here for some helpful information](https://github.com/mrdoob/three.js/wiki/How-to-run-things-locally)
+
+If you got your world up and running then everything looks good and in the next section we will explore how to navigate the world.
+
+Before we do that, lets quickly review the files and folders you see under the "webapp" folder.
+We will go through some of them in detail later on, as you will have to modify some of them.
+
+* "js" folder - this contains the Visha Javascript files. You won't have to do anything with them until and unless you want to modify the source code or see how things work
+* "lib" folder - this contains various libraries required by Vishva. These include babylonjs, jquery, jqueryui,edit control, water material, color picker. Again nothing you need to interact with directly
+* "vishva" folder - this is your most important folder. this contains all the assets you will use in your world, the worlds themselves and some internal assets used by Vishva. You will be adding assets and worlds here. We will come back to this later on
+* "assets.js" file - this tells Vishva all the assets it needs to make available to the user. You will have edit this file everytime you add an asset to the "vishva" folder
+* 
+
+
+
+
 
 
 
