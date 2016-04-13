@@ -19,7 +19,8 @@ Lets look at each of these operations.
 
 | operation  | description |
 | ---------- | ------------|
-| use as avatar | if the object you have selected has a skeleton and has all the necessary avatar animations then you can use it as your avatar. When you select this operation the camera will switch focus to this object. Th edit control will disappear from this object, as Avatars cannot be selected for edit. Your previous Avatar will become selectable and can be edited. (TODO :Currently a check is only made to make sure the target object has a skeletion. Check for animations still has to be done |
-| use as terrain | you can add a terrain mesh to a scene and use that as a terrain. this operation allows you to do that. on doing this the edit control disappears from this object, as terrains like avatars are unselectable. the previous terrain becomes selectable and can be deleted if you so wish.|
+| use as avatar | if the object you have selected has a skeleton and has all the necessary avatar animations then you can use it as your avatar. When you select this operation the camera will switch focus to this object. The edit control will disappear from this object, as Avatars cannot be selected for edit. Your previous Avatar will become selectable and can be edited. (TODO :Currently a check is only made to make sure the target object has a skeleton. Check for animations still TODO) |
+| use as terrain | you can add a terrain mesh to a scene and use that as a terrain. this operation allows you to do that. on doing this the edit control disappears from this object, as terrains like avatars are unselectable. the previous terrain becomes selectable and can be deleted if you so wish. (TODO all objects above ore below the terrain should maintain the same distance as previous terrain)|
+
 
 
