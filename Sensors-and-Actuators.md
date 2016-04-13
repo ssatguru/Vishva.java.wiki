@@ -1,0 +1,29 @@
+Sensors and Actuators provide a quick and easy way to add behaviors to your scene without doing any coding.
+
+You can attach sensor and actuators to any object in Vishva.
+
+You can attach multiple sensors and actuators to an object.
+
+Sensors make objects sense events or happenings in the world and emit a signal. A signal could be any arbitrary string.
+
+Actuators  make objects do something whenever some object emit some signal.
+
+Here is a simple example.
+
+Attach a "touch sensor" to an object and set the signal id to lets say "foo"
+This "sensor" makes an object sensitive to a mouse click. So now whenever the user clicks the object, the object will emit the signal "foo".
+
+Attach a "rotator actuator" to another object and set its signal id to "foo".
+This will make the actuator rotate the object whenever any object emits the signal "foo".
+
+
+
+
+
+
+
+
+
+
+
+
