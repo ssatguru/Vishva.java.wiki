@@ -1,3 +1,4 @@
+### about
 Sensors and Actuators provide a quick and easy way to add behaviors to your scene without doing any coding.
 
 You can attach sensor and actuators to any object in Vishva.
@@ -29,13 +30,13 @@ As you can see, lots of possibilities.
 All sensors and actuators have some common properties and some properties specific to that sensor or actuator.
 Lets looks at these common properties first
 
-### Sensors
+### sensors
 
 | property | description |
 | -------- | ----------- |
 | signalId | this is the signal emitted by this sensor whenever an event , to which it is sensitive to, happens |
 
-### Actuator
+### actuators
 | property | description |
 | -------- | ----------- |
 | signalId | this is the signalId to which an actuator reacts to. It actuates whenever something emits this signalId |
@@ -45,6 +46,9 @@ Lets looks at these common properties first
 | startSignalId| this signalId is emitted by the actuator when it starts actuating |
 | stopSignalId | this signalId is emitted by the actuator when it stops actuating  |
 
+In addition to the above properties, each sensor and actuators may have have properties specific to them. 
+
+Each sensor and actuators have their own separate documentation. See them for these specific properties
 
 
 
