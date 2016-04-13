@@ -11,21 +11,46 @@ and thus has to be done manually.
 
 The system has been kept simple to reduce the manual effort involved.
 Lets take an example to show how this is done.
+
 Let say you have a 3d model of a tree in a babylon file called "tree.babylon" and a diffuse texture file called
  "tree_diffuse.jpeg"
-Create a small image file 64px by 64px for use as your asset icon.
-Create a folder under "webapp/vishva/assets/vegetation" called  "tree" (same name as your babylon file).
+
+* Create a small image file 64px by 64px for use as your asset icon.
+* Create a folder under "webapp/vishva/assets/vegetation" called  "tree" (same name as your babylon file).
 Instead of "vegetation" you can any other existing folder under assets or create a new one.
 Folder like "vegetation" are just meant for classification.
-Add all your files under this new folder called "tree".
-Now open and edit the file "webapp/assets.js".
+* Add all your files under this new folder called "tree".
+* Now open and edit the file "webapp/assets.js".
 this file describe all the assets which Vishva will make available to the user.
 this is how it looks
 ```
+assets={
+	primitives:["plane","box","sphere","disc","cylinder","cone","torus"],
+	skyboxes:["desert","dusk","hilly","rain","TropicalSunnyDay"],
+	structures:["farm_barn_01","farm_silo_01","tipi","huts","coffin"],
+	vegetations:["farm_tree_01","farm_stump_01","farm_rocks_01","tree1"],
+	characters:["Joan","Vincent"],
+	vehicles:["farm_tractor_01"],
+	sounds:["door.mp3","forest-ambient.ogg","nature-ambiance.ogg","soft-forest-music.ogg","tractor.wav","hello.mp3"]
+}
 ```
 
+Because you added your "tree" folder under the "vegetation" folder add an entry in "vegetations" so it looks like this
 
+```
+          vegetations:["farm_tree_01","farm_stump_01","farm_rocks_01","tree1","tree"],
+```
 
+if instead of "vegetations" you created another category then just add that one
+
+```
+         myCategory:["tree"]
+```
+Save this file and your are done!
+
+Next time when you start Vishva, click "add" button in the menu and then click "vegetation". Your asset will show up in the list below. If you added a asset icon it will show up here. 
+if instead of "vegetation" you created another category then that category will show up under "add"
+clicking your asset icon will now add the asset to the scene.
 
 
 
