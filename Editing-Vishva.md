@@ -4,7 +4,7 @@ To do so right click any item you want to edit.
 
 Two things will happen when you do that.
 * an edit control with three edit axis would appear on the object
-* an edit dialog box would open up (if you do not like the edit box opening up automatically on selecting an item you can change this behavior from the setting menu. (Note: settings is on TODO list)).\\You can close the edit dialog box and open it up anytime from the menu
+* an edit dialog box would open up (if you do not like the edit box opening up automatically on selecting an item you can change this behavior from the setting menu. (Note: settings is on TODO list)).You can close the edit dialog box and open it up anytime from the menu
 
 You can now use the three axis to move, rotate or scale the object.
 Press keys "1", "2" or "3" to switch between move, rotate and scale mode.
@@ -29,5 +29,6 @@ Lets look at each of these operations.
 | switch to local /global axis | this will switch the   three edit control axis between local and global mode|
 | sensors and actuators | this allows you to add sensors and/or actuators to the mesh selected. see page on sensors and actuators for more details|
 | properties | this allows you to check the transform (position,rotation,scale), material (TODO) and animation (if skeleton present) properties  of the mesh.  If the selected object has a skeleton and if that skeleton has animation ranges then this will list out those ranges and allow you to play any of them. you can play them at different speed and loop them if you so desire |
+|TODO: turn on SNAP| this would allow you to move or rotate object in SNAP mode with options to snap in local or world grid.|
 
 
