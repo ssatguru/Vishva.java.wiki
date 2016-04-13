@@ -6,7 +6,7 @@ The steps to adding objects to Vishva are simple but manual.
 Remember that Vishva does not have any server component. 
 Every thing runs inside the browser. 
 Unfortunately the browser has restrictions on accessing local files and folders.
-As handling assets involves moving files and folders this thus isn't something which can done from within the browser.
+As handling assets involves moving files and folders this, thus, isn't something which can done from within the browser
 and thus has to be done manually.
 
 The system has been kept simple to reduce the manual effort involved.
@@ -37,7 +37,7 @@ For simplicity the assets folder is just two level deep.
 
 The first level folder are category folders
 
-The second level are asset folder. Each asset folder contains that asset's files (model,texture etc)
+The second level are asset folders. Each asset folder contains that asset's files (model,texture etc)
 
 ```
              assets
@@ -60,20 +60,32 @@ Five category folder are special and treated differently
                    terrain (TODO)
 ```
 Do not delete any of these folder
-Do not add or delete anything under the primitive folder.
+Do not add or delete anything under the "primitives" folder.
 You can add suitable files and folders under any of the other category folders
 
 We will cover these in a separate section (TODO)
 
 Now Lets take an example of how to add our own asset.
 
-Let say you have a 3d model of a tree in a Babylon file called "tree.babylon" and a diffuse texture file called
- "tree_diffuse.jpeg"
+Let say you have a 3D model of a tree in a Babylon file called "tree.babylon" and a diffuse texture file called
+ "tree-diffuse.jpeg"
 
 * Create a small image file 64px by 64px for use as your asset icon. Name it "tree.jpeg". This is optional but recommended. This image will help you identify and select your asset under Vishva.
-* Create a folder under "vegetation" folder. Name it "tree" - same name as your Babylon file.
-Instead of "vegetation" you can any other existing category folder  or create a new one.
+* Create a new folder under "vegetation" folder. Name it "tree" - same name as your Babylon file.
+Instead of "vegetation" you can use any other existing category folder  or create a new one.
 * Add all your asset files under this new asset folder "tree".
+```
+             assets
+                   primitives
+                   skyboxes
+                   structures
+                   vegetations
+                             tree
+                                  tree.babylon
+                                  tree.jpeg
+                                  tree-diffuse.jpeg
+                   ....
+```
 * Now open and edit the file "webapp/assets.js".
 this file describe all the assets which Vishva will make available to the user.
 this is how it looks
@@ -88,7 +100,8 @@ assets={
 	sounds:["door.mp3","forest-ambient.ogg","nature-ambiance.ogg","soft-forest-music.ogg","tractor.wav","hello.mp3"]
 }
 ```
-Its abasiclaly a list of category and asset folders.
+Its basically a list of category and asset folders.
+
 Because you added your "tree" folder under the "vegetation" folder add an entry in "vegetations" so it looks like this
 
 ```
@@ -100,10 +113,13 @@ if instead of "vegetations" you created another category then just add the new c
 ```
          myCategory:["tree"]
 ```
+Mind the commas :)
+
 Save this file and your are done!
 
-Next time when you start Vishva, click "add" button in the menu and then click "vegetation". Your asset will show up in a dialog named "vegetaion". If you added a asset icon it will show up too. 
-if instead of "vegetation" you had created another category then that category will show up under "add"
+Next time when you start Vishva, click "add" button in the menu and then click "vegetation". Your asset will show up in a dialog named "vegetation". If you added a asset icon it will show up too. 
+if instead of "vegetation" you had created another category then that category will show up under "add".
+
 clicking your asset icon will add the asset to the scene.
 
 
