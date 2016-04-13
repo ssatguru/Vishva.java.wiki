@@ -2,7 +2,8 @@ You can bring any Babylon asset into Vishva.
 So, for example you can build a 3D asset in blender, export it as a Babylon file and add it as a Vishva's asset.
 Once a Vishva's asset, the object can be pulled into any Vishva's world.
 
-The steps to adding objects to Vishva are simple but manual.
+The steps to adding objects to Vishva are simple , they just involve adding files and folders in the appropriate places.
+The steps though simple are manual.
 Remember that Vishva does not have any server component. 
 Every thing runs inside the browser. 
 Unfortunately the browser has restrictions on accessing local files and folders.
@@ -102,7 +103,7 @@ assets={
 ```
 Its basically a list of category and asset folders.
 
-Because you added your "tree" folder under the "vegetation" folder add an entry in "vegetations" so it looks like this
+Because you added your "tree" folder under the "vegetation" folder, add an entry in "vegetations" so it looks like this
 
 ```
           vegetations:["farm_tree_01","farm_stump_01","farm_rocks_01","tree1","tree"],
@@ -113,7 +114,7 @@ if instead of "vegetations" you created another category then just add the new c
 ```
          myCategory:["tree"]
 ```
-Mind the commas :)
+Mind the commas :). All categories except the last one ends with a comma.
 
 Save this file and your are done!
 
