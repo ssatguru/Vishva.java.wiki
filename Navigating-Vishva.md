@@ -16,5 +16,11 @@ http://localhost:8080/index.html
 ### Moving around
 You move around in the world using your avatar. You use the standard "wasd" or arrow keys to move your avatar
 
-|w or left arrow | move left|
-
+| key              | to           |
+| ---------------  | ------------ |
+| w or left arrow  | turn left    |
+| d or right arrow | turn right   |
+| w or up arrow    | move forward |
+| s or down arrow  | move back    |
+| q                | strafe left  |
+| e                | strafe right |
