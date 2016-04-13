@@ -27,8 +27,9 @@ Further for each actuator you can specify a  start signal and/or an end signal. 
 
 As you can see, lots of possibilities.
 
-All sensors and actuators have some common properties and some properties specific to that sensor or actuator.
-Lets looks at these common properties first
+All sensors and actuators have some common properties and some properties specific to them.
+
+Lets looks at the common properties first
 
 ### sensors
 
