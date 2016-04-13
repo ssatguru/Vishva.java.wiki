@@ -11,7 +11,7 @@ If you are editing an existing world you might want to save the file over the ex
 
 Couple of things about these world files :)
 
-These world files are just standard Babylon scene file with some additional Vishva specific data in it.
+These world files are just standard Babylon scene file with some additional Vishva specific data in them.
 Vishva serializes and stores all your sensors and actuators data in these files.
 Fortunately the Babylon engine only uses data it recognizes and ignores the rest.
 Vishva when it loads the world, reads all its own data first and then passes the file to the engine for it to do its thing. 
