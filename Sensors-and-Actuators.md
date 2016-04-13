@@ -49,7 +49,7 @@ Lets looks at the common properties first
 
 In addition to the above properties, each sensor and actuators may have have properties specific to them. 
 
-Each sensor and actuators have their own separate documentation. See them for these specific properties
+Each sensor and actuators have their own separate documentation (TODO). See them for these specific properties
 
 
 
