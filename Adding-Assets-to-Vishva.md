@@ -12,10 +12,34 @@ and thus has to be done manually.
 The system has been kept simple to reduce the manual effort involved.
 Lets take an example to show how this is done.
 
+Let review Vishva's folder structure
+
+```
+webapp
+	js
+	lib
+	vishva
+             assets
+             internal
+             worlds 
+```
+
+All your assets will go under the "assets" folder.
+
+```
+             assets
+                   primitives
+                   skyboxes
+                   structures
+                   vegetations
+                   ....
+```
+
+
 Let say you have a 3d model of a tree in a babylon file called "tree.babylon" and a diffuse texture file called
  "tree_diffuse.jpeg"
 
-* Create a small image file 64px by 64px for use as your asset icon.
+* Create a small image file 64px by 64px for use as your asset icon. name it "tree.jpeg". This is optional but recommended.
 * Create a folder under "webapp/vishva/assets/vegetation" called  "tree" (same name as your babylon file).
 Instead of "vegetation" you can any other existing folder under assets or create a new one.
 Folder like "vegetation" are just meant for classification.
