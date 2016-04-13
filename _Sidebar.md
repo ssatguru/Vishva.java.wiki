@@ -1,4 +1,4 @@
-[Home](Home)
+[Welcome!](Welcome-to-the-Vishva-wiki!)
 
 [Installing Vishva](Installing-Vishva)
 
