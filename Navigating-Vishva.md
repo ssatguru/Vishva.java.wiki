@@ -25,7 +25,7 @@ You move around in the world using your avatar. You use the standard "wasd" or a
 | q                | strafe left  |
 | e                | strafe right |
 
-While moving you can use your mouse to turn your avatar. To do that press left mouse button and drag mouse left or right to turn your avatar left or right.
+While moving you can also use your mouse to turn your avatar. To do that press left mouse button and drag mouse left or right to turn your avatar left or right.
 
 While moving or stationary press left mouse button and drag mouse up down, to look up down.
 
@@ -51,7 +51,7 @@ Press the "F" key or mouse right click the object again. The camera will now shi
 
 Pressing mouse left key and dragging the mouse will now move the camera around the object rather than around your avatar. Scrolling your mouse scroll wheel backward and forward will zoom the camera towards or away from the object.
 
-Pressing "CTL" key and dragging your mouse up/down or left/right with left key pressed will pan the camera up/down or left/right. (If this does not happen then you probably forgot to focus on the object, press "F" to do that).
+Pressing "CTL" key and dragging your mouse up/down or left/right with left mouse key pressed will pan the camera up/down or left/right. (If this does not happen then you probably forgot to focus on the object, press "F" to do that).
 
 To shift focus back to your avatar either deselect the object or move your avatar.
 
