@@ -17,8 +17,8 @@ While an object is selected you can perform various operations on it, as listed 
 
 Lets look at each of these operations.
 
-| operation  | description |
-| ---------- | ------------|
+| operation         | description |
+| ----------------- | ------------|
 | use as avatar | if the object you have selected has a skeleton and has all the necessary avatar animations then you can use it as your avatar. When you select this operation the camera will switch focus to this object. The edit control will disappear from this object, as Avatars cannot be selected for edit. Your previous Avatar will become selectable and can be edited. (TODO :Currently a check is only made to make sure the target object has a skeleton. Check for animations still TODO) |
 | use as ground| you can add a new ground mesh to a scene and use that as a ground. this operation allows you to do that. on doing this the edit control disappears from this object, as ground like avatars are unselectable. the previous ground becomes selectable and can be deleted if you so wish. (TODO all objects above or below the ground should maintain the same distance as previous ground)|
 | download mesh | you can download the selected mesh as a babylon file. You can then use this in a separate world if you so desire. Any changes you made to the mesh will be preserved in that file. (TODO: allow download with textures in a zip file ) |
