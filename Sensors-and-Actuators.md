@@ -18,7 +18,7 @@ This will make the actuator rotate the object whenever anybody emits the signal 
 
 So now whenever  user clicks the first object the second object will rotate.
 
-You could attach a "mover actuator" to another object and set the signal id to the same "foo"
+You could attach a "mover actuator" to a third object and set the signal id to the same "foo"
 
 Now when the use clicks the first object , the second object will rotate and the third object will move.
 
