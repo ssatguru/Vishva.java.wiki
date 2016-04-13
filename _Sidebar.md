@@ -1,4 +1,4 @@
-[Home](https://github.com/ssatguru/Vishva/wiki)
+[Home]()
 
 [Installing Vishva](Installing-Vishva)
 
