@@ -29,20 +29,21 @@ As you can see, lots of possibilities.
 All sensors and actuators have some common properties and some properties specific to that sensor or actuator.
 Lets looks at these common properties first
 
-### Senors
+### Sensors
 
 | property | description |
 | -------- | ----------- |
-| signalId | this is the signal emitted by this sensor whenever an event , to which it is sensitive to happens |
+| signalId | this is the signal emitted by this sensor whenever an event , to which it is sensitive to, happens |
 
 ### Actuator
 | property | description |
 | -------- | ----------- |
-| signalId | this is the signalId to which an actuator reacts to. I actuates whenever something emits this signalId |
+| signalId | this is the signalId to which an actuator reacts to. It actuates whenever something emits this signalId |
 | autostart | if set to true the actuator actuate or starts immediately after you are done editing the object.|
-| loop | if set to true the actuator starts up again after it stops. Does not wait for a signal to start it up again|
+| loop | if set to true the actuator starts up again immediately after it stops. Does not wait for a signal to start it up again|
 | toggle | if set to true the actuator behaves in the "opposite" manner each time. So for "mover" the first touch might move the object forward, the second backward, third forward and so on. Some actuator , like sound, ignore this|
-
+| startSignalId| this signalId is emitted by the actuator when it starts actuating |
+| stopSignalId | this signalId is emitted by the actuator when it stops actuating  |
 
 
 
