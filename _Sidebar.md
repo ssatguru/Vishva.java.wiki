@@ -1,1 +1,2 @@
-side bar
+[Home](Home)
+[Editing Vishva](Editing-Vishva)
