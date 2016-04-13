@@ -1,4 +1,4 @@
-You can bring any Babylon file into Vishva.
+You can bring any Babylon asset into Vishva.
 So, for example you can build a 3D asset in blender, export it as a Babylon file and add it as a Vishva's asset.
 Once a Vishva's asset, the object can be pulled into any Vishva's world.
 
@@ -10,7 +10,6 @@ As handling assets involves moving files and folders this thus isn't something w
 and thus has to be done manually.
 
 The system has been kept simple to reduce the manual effort involved.
-Lets take an example to show how this is done.
 
 Let review Vishva's folder structure
 
@@ -34,8 +33,30 @@ All your assets will go under the "assets" folder.
                    vegetations
                    ....
 ```
+For simplicity the assets folder is just two level deep. 
+The first level folder are category folders
+The second level are asset folder. Each asset folder contains that asset's files (model,texture etc)
 
-
+```
+             assets
+                   primitives
+                       box
+                       sphere
+                       ...
+                   skyboxes
+                   ....
+```
+You can add more category folders and name them whatever you want.
+Five category folder are special and treated differently
+```
+           assets
+                   primitives
+                   skyboxes
+                   textures
+                   sound
+                   terrain (TODO)
+```
+Now Lets take an example to show how this is done.
 Let say you have a 3d model of a tree in a babylon file called "tree.babylon" and a diffuse texture file called
  "tree_diffuse.jpeg"
 
