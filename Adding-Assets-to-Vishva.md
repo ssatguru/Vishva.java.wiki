@@ -56,6 +56,10 @@ Five category folder are special and treated differently
                    sound
                    terrain (TODO)
 ```
+Do not delete any of these folder
+Do not add or delete anything under the primitive folder.
+You can add suitable files and folders under the other category folders
+
 Now Lets take an example to show how this is done.
 Let say you have a 3d model of a tree in a babylon file called "tree.babylon" and a diffuse texture file called
  "tree_diffuse.jpeg"
