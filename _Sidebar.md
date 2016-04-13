@@ -7,3 +7,5 @@
 [Editing Vishva](Editing-Vishva)
 
 [Sensors and Actuators](Sensors-and-Actuators)
+
+[Adding Assets to Vishva](Adding-Assets-to-Vishva)
