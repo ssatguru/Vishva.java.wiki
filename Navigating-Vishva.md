@@ -18,7 +18,7 @@ You move around in the world using your avatar. You use the standard "wasd" or a
 
 | key              | to           |
 | ---------------  | ------------ |
-| w or left arrow  | turn left    |
+| a or left arrow  | turn left    |
 | d or right arrow | turn right   |
 | w or up arrow    | move forward |
 | s or down arrow  | move back    |
