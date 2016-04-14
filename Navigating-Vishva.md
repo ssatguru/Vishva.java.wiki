@@ -28,11 +28,11 @@ You can, of course, move you avatar towards an object, maybe in a first person v
 
 A better way is to select an object and focus the camera on it.
 
-To do that right click the object you are interested in.
+To select an object, right click the object you are interested in.
 
 When you do this three edit axis will appear on the object.
 
-Press the "F" key or right click the object again. The camera will now shift focus from your avatar to  the object.
+To focus, press the "F" key or right click the object again. The camera will now shift focus from your avatar to  the object.
 
 Pressing mouse left key and dragging the mouse will now move the camera around the object rather than around your avatar. Scrolling your mouse scroll wheel backward and forward will zoom the camera towards or away from the object.
 
