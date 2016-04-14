@@ -64,6 +64,7 @@ If set to false the user will not see the UI and nor will he be able to select a
 
 The sensors and actuators  attached to objects will ofcourse continue to work
 
+### default world
 You can also specify a default world. 
 
 This is the world which is loaded when no "?world=" parm is given in the url.
@@ -78,7 +79,7 @@ config={
 };
 ```
 
-This indicates the Vishva should load  the demo world if now world was specified.
+This indicates the Vishva should load  the demo world if no world was specified.
 
 If Visvha is unable to locate the world in the "worlds.js" file then it will load an empty world.
 
@@ -90,9 +91,7 @@ Lets save you have developed a world and want to show it on the internet.
 
 This is very simple.
 
-Just upload your "webapp" folder with all the files and folder under it, to your web site and then just
-
-provide a link to the "webapp/index.html" file.
+Just upload your "webapp" folder with all the files and folder under it, to your web site and then provide a link to the "webapp/index.html" file.
 
 
 
