@@ -25,7 +25,7 @@ var worlds={
 };
 ```
 
-This is what you get when you download Vishva.
+This is the "worlds.js" file that you get when you download Vishva.
 As you will recollect from "saving your world" section all the worlds are located under "vishva/worlds" folder.
 So this config file just says there is a world called "demo" which is located at "vishva/worlds/demos/demo1/demo.js"
 to add your world just add it in this file
@@ -37,13 +37,14 @@ var worlds={
 			"sceneFile":"demo",
 			"editEnabled":"true"
 		},
-                "myWorld:{
-			"worldFolder":"demos",
-			"sceneFolder":"demo1",
-			"sceneFile":"demo",
+               "myWorld:{
+			"worldFolder":"italy",
+			"sceneFolder":"rome",
+			"sceneFile":"colosseum",
 			"editEnabled":"true"
-		},
+		}
 };
 ```
+myWorld is  "vishva/worlds/italy/rome/colosseum.js"
 
 
