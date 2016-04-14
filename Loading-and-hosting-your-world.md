@@ -83,7 +83,7 @@ This indicates the Vishva should load  the demo world if no world was specified.
 
 ### creating an empty new world
 
-If you specify a world and if Visvha is unable to locate the world in the "worlds.js" file then it will create an empty new world.
+If you specify a world and Visvha is unable to locate the world in the "worlds.js" file then it will create an empty new world.
 
 If you do not specify a world and your "config.js" does not provide a default world then  too, Visha will create an empty new world.
 
