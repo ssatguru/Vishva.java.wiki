@@ -58,6 +58,12 @@ var worlds={
 ```
 Thus "myWorld" is  "vishva/worlds/italy/rome/colosseum.js".
 
+The "editEnabled" property tells Vishva if it should allow users to edit the world or download from the world.
+
+If set to false the user will not see the UI and nor will he be able to select any item for edit.
+
+The sensors and actuators  attached to objects will ofcourse continue to work
+
 You can also specify a default world. 
 
 This is the world which is loaded when no "?world=" parm is given in the url.
