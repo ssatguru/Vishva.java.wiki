@@ -89,7 +89,7 @@ If you do not specify a world and your "config.js" does not provide a default wo
 
 An empty world just contains an ArcRotate camera, an avatar, a flat ground, a sun and a skybox.
 
-You can the start to flesh out this world and save it.
+You can then start to flesh out this world .
 
 ### use an existing scene as your world.
 
