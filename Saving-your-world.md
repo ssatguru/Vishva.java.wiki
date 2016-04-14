@@ -9,7 +9,7 @@ You would normally right click the link and do a save as.
 
 If you are editing an existing world you might want to save the file over the existing world file.
 
-Couple of things about these world files :)
+Few words about these world files
 
 These world files are just standard Babylon scene file with some additional Vishva specific data in them.
 Vishva serializes and stores all your sensors and actuators data in these files.
