@@ -1,4 +1,4 @@
-Welcome to the Vishva wiki!
+Welcome to the Vishva Wiki.
 
 [Installing Vishva](Installing-Vishva)
 
