@@ -3,13 +3,13 @@ You can edit any of the objects inside Vishva.
 To do so right click any object you want to edit.
 
 Two things will happen when you do that.
-* an edit control with three edit axis would appear on the object
+* an edit control with three edit axes would appear on the object
 * an edit dialog box would open up (if you do not like the edit box opening up automatically on selecting an item you can change this behavior from the setting menu. (Note: settings is on TODO list)).You can close the edit dialog box and open it up anytime from the menu
 
-You can now use the three axis to move, rotate or scale the object.
+You can now use the three axes to move, rotate or scale the object.
 Press keys "1", "2" or "3" to switch between move, rotate and scale mode.
 
-Press "F" to focus on the object to check it out in detail as explained in the previous page.
+Press "F" to focus on the object to check it out in detail, as explained in the section on "Navigating Vishva".
 
 Once you are done editing press "ESC" key to deselect the item.
 
