@@ -1,5 +1,3 @@
-this is pretty simple.
-
 Click "Environment" button in the menu to bring up the Environment dialog box
 
 Here you can change the following environment properties.
