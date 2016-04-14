@@ -95,13 +95,13 @@ You can the start to flesh out this world and save it.
 
 If you already have a BabylonJS scene file, may be created using some other software, you can use that too, to create your world. 
 
-Change the filetype from ".babylon" to ".js" and save it a new or existing world folder.
+Change the filetype from ".babylon" to ".js" and save it in a new or existing world folder.
 
 Add necessary entries to "worlds.js" config file .
 
 Load it like any other Vishva world.
 
-Vishva will add an arcrotate camera, an avatar, sun, skybox and camera to it.
+Vishva will add an ArcRotate camera, an avatar, sun  and a skybox to it.
 
 You can now start editing it.
 
