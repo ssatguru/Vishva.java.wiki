@@ -49,6 +49,26 @@ In addition to the above properties, each sensor and actuators may have have pro
 
 Each sensor and actuators have their own separate documentation (TODO). See them for these specific properties
 
+### adding sensors and actuators
+
+select the object  you want to add sensor or actuator to.
+
+from the edit dialog box select "Sensors & Actuators"
+
+another dialog box will open up with two tabs - one for selector another for actuator
+
+each has a drop down box with a list of available sensor and actuators
+
+select one and click add button to add one with default properties
+
+click edit to edit various properties 
+
+note: when an object is selected, sensors or actuators on that object are disabled. They get re-activated the moment you deselect the object.
+
+
+
+
+
 
 
 
