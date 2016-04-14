@@ -1,9 +1,7 @@
 ### about
 Sensors and Actuators provide a quick and easy way to add behaviors to your scene without doing any coding.
 
-You can attach sensor and actuators to any object in Vishva.
-
-You can attach multiple sensors and actuators to an object.
+You can attach sensor and actuators to any object in Vishva and you can attach multiple sensors and actuators to an object.
 
 Sensors make objects sense events or happenings in the world and emit a signal ( a signal is any arbitrary string).
 
