@@ -24,7 +24,7 @@ var worlds={
 			"worldFolder":"demos",
 			"sceneFolder":"demo1",
 			"sceneFile":"demo",
-			"editEnabled":"true"
+			"editEnabled":true
 		}
 };
 ```
@@ -46,13 +46,13 @@ var worlds={
 			"worldFolder":"demos",
 			"sceneFolder":"demo1",
 			"sceneFile":"demo",
-			"editEnabled":"true"
+			"editEnabled":true
 		},
  "myWorld:{
 			"worldFolder":"italy",
 			"sceneFolder":"rome",
 			"sceneFile":"colosseum",
-			"editEnabled":"true"
+			"editEnabled":true
 		}
 };
 ```
