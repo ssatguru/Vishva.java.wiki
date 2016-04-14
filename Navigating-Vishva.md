@@ -12,11 +12,11 @@ You move around in the world using your avatar. You use the standard "wasd" or a
 
 While moving you can also use your mouse to turn your avatar. To do that press left mouse button and drag mouse left or right to turn your avatar left or right.
 
-While moving or stationary press left mouse button and drag mouse up down, to look up down.
+While moving or stationary, press left mouse button and drag mouse up down, to look up down.
 
-While stationary pressing left mouse button  and dragging it left right will rotate the camera around your avatar
+While stationary, pressing left mouse button  and dragging it left right will rotate the camera around your avatar
 
-At any time use your mouse middle scroll wheel to zoom towards or away from your avatar by scrolling the wheel forward or backward
+At any time use your mouse middle scroll wheel, to zoom towards or away from your avatar by scrolling the wheel forward or backward
 
 If you zoom too close to your avatar, your avatar will disappear and you will enter first person view.
 
@@ -24,7 +24,7 @@ Zoom out to go back into third person view.
 
 ### checking objects around you
 
-You can, of course, move you avatar towards an object, maybe in a first person view, to check out the object, 
+You can, of course, move you avatar towards an object, maybe in a first person view, to check out an object, 
 
 A better way is to select an object and focus the camera on it.
 
