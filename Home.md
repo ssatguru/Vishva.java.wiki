@@ -1,4 +1,17 @@
 Welcome to the Vishva wiki!
 
-Click the links on the right to see instructions on installing and using Vishva
+[Installing Vishva](Installing-Vishva)
 
+[Navigating Vishva](Navigating-Vishva)
+
+[Editing Vishva](Editing-Vishva)
+
+[Sensors and Actuators](Sensors-and-Actuators)
+
+[Changing Vishva's Environment](Changing-Vishva's-Environment)
+
+[Adding Assets to Vishva](Adding-Assets-to-Vishva)
+
+[Saving your world](Saving-your-world)
+
+[Loading and hosting your world](Loading-and-hosting-your-world)
