@@ -81,9 +81,27 @@ config={
 
 This indicates the Vishva should load  the demo world if no world was specified.
 
-If Visvha is unable to locate the world in the "worlds.js" file then it will load an empty world.
+### creating an empty new world
 
-An empty world just contains an avatar, a flat ground, a sun and a skybox.
+If you specify a world and if Visvha is unable to locate the world in the "worlds.js" file then it will create an empty new world.
+
+If you do not specify a world and your "config.js" does not provide a default world then  too visha will create an empty new world
+
+An empty world just contains a arcrotate camera, an avatar, a flat ground, a sun and a skybox.
+
+You can the start to flesh out this world and save it.
+
+### use an existing scene as your world.
+
+If you already have a BabylonJS scene file, may be created using some other software, you can use that too to create your world. Change the filetype from ".babylon" to ".js" and save it a new or existing world folder.
+
+Add necessary entry to "worlds.js" config file and load it.
+
+Vishva will add an arcrotate camera, an avatar, sun, skybox and camera to it.
+
+You can now start editing it.
+
+You can also load it as an asset into an existing or empty world. See the page on adding assets
 
 ### hosting your world
 
