@@ -11,3 +11,5 @@
 [Adding Assets to Vishva](Adding-Assets-to-Vishva)
 
 [Saving your world](Saving-your-world)
+
+[Loading and hosting your world](Loading-and-hosting-your-world)
