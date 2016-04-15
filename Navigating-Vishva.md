@@ -24,7 +24,7 @@ Zoom out to go back into third person view.
 
 ### checking objects around you
 
-You can, of course, move you avatar towards an object, maybe in the first person view, and check the object, 
+You can, of course, move you avatar towards an object, maybe in the first person view, and check that object.
 
 A better way is to select an object and focus the camera on it.
 
