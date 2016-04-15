@@ -60,6 +60,7 @@ Another thing you might be wondering about, is the filetype of the scene file. B
 Not so with ".babylon" files. For these files you have to specifically tell the server that it is ok to compress them. If you are using some web site provider you may not have an option to do so. Babylon scene files are usually very large, and compressing them do make a big difference, so we decided to go with ".js" filetype.
 
 So in summary you should save your world file , under the worlds folder, 2 level deep. No need to store any texture files here, they will be picked up from the asset folders. While saving save your file as ".js" files.
+
 While working on your world save your world often.
 
 
