@@ -15,11 +15,11 @@ This "sensor" makes an object sensitive to a mouse click. So now whenever the us
 Attach a "rotator actuator" to another object and set its signal id to "foo".
 This will make the actuator rotate the object whenever somebody emits the signal "foo".
 
-So now whenever  user clicks the first object the second object will rotate.
+So now whenever  the user clicks the first object the second object will rotate.
 
 You could attach a "mover actuator" to a third object and set the signal id to the same "foo"
 
-Now when the use clicks the first object , the second object will rotate and the third object will move.
+Now when the user clicks the first object , the second object will rotate and the third object will move.
 
 Further for each actuator you can specify a  start signal and/or an end signal. If you do so then every time the the actuator starts actuating an  object it will emit a start signal and whenever the actuation ends it will emit an end signal. These signals can now trigger other actuators. This way you can chain actuators together.
 
