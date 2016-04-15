@@ -79,7 +79,7 @@ config={
 };
 ```
 
-This indicates the Vishva should load  the demo world if no world was specified.
+This tells the Vishva that it should load  the "demo" world if no world was specified in the url.
 
 ### creating an empty new world
 
