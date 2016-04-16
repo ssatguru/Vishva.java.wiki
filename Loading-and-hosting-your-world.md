@@ -87,6 +87,8 @@ If you specify a world and Visvha is unable to locate the world in the "worlds.j
 
 If you do not specify a world and your "config.js" does not provide a default world then  too, Visha will create an empty new world.
 
+You can explicitly ask Vishva to create an empty new world by specifying "world=empty" in the URL.
+
 An empty world just contains an ArcRotate camera, an avatar, a flat ground, a sun and a skybox.
 
 You can then start to flesh out this world .
