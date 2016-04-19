@@ -21,16 +21,19 @@ Lets look at each of these operations.
 
 | operation         | description |
 | ----------------- | ------------|
-| use as avatar | if the object you have selected has a skeleton and has all the necessary avatar animations then you can use it as your avatar. When you do this operation the camera will switch focus to this object. The edit control will disappear from this object, as Avatars cannot be selected for edit. Your previous Avatar will become selectable and can be edited. (TODO :Currently a check is only made to make sure the target object has a skeleton. Check for animations still TODO) |
-| use as ground| you can add a new ground mesh to a scene and use that as a ground. this operation allows you to do that. on doing this the edit control disappears from this object, as ground like avatars are unselectable. the previous ground becomes selectable and can be deleted if you so wish. (TODO all objects above or below the ground should maintain the same distance as previous ground)|
-| download mesh | you can download the selected mesh as a babylon file. You can then use this in a separate world if you so desire. Any changes you made to the mesh will be preserved in that file. (TODO: allow download with textures in a zip file ) |
-| clone mesh | this will create a copy of the selected mesh . The new mesh will be slightly displace from the original mesh. Th edit control will now appear on the cloned mesh. The cloned mesh is assigned a new unique ID|
-| delete mesh |  this will dispose off the mesh|
-| undo | this will undo any action performed using the edit control- in other words just move, rotate or scale. Cannot undo things like delete| 
-| redo | this will redo any action performed using the edit control|
+| Use as avatar | if the object you have selected has a skeleton and has all the necessary avatar animations then you can use it as your avatar. When you do this operation the camera will switch focus to this object. The edit control will disappear from this object, as Avatars cannot be selected for edit. Your previous Avatar will become selectable and can be edited. (TODO :Currently a check is only made to make sure the target object has a skeleton. Check for animations still TODO) |
+| Use as ground| you can add a new ground mesh to a scene and use that as a ground. this operation allows you to do that. on doing this the edit control disappears from this object, as ground like avatars are unselectable. the previous ground becomes selectable and can be deleted if you so wish. (TODO all objects above or below the ground should maintain the same distance as previous ground)|
+|Make parent | This works if multiple meshes are selected (see above on how to select multiple meshes). This operation will make the last mesh selected as parent of all the previously selected meshes |
+|Remove parent | removes the parent of the selected mesh |
+|Remove Children | removes all children of the selected mesh |
+| Download mesh | you can download the selected mesh as a babylon file. You can then use this in a separate world if you so desire. Any changes you made to the mesh will be preserved in that file. (TODO: allow download with textures in a zip file ) |
+| Clone mesh | this will create a copy of the selected mesh . The new mesh will be slightly displace from the original mesh. Th edit control will now appear on the cloned mesh. The cloned mesh is assigned a new unique ID|
+| Delete mesh |  this will dispose off the mesh|
+| Undo | this will undo any action performed using the edit control- in other words just move, rotate or scale. Cannot undo things like delete| 
+| Redo | this will redo any action performed using the edit control|
 | switch to local /global axis | this will switch the   three edit control axis between local and global mode|
-| sensors and actuators | this allows you to add sensors and/or actuators to the mesh selected. see page on sensors and actuators for more details|
-| properties | this allows you to check the transform (position,rotation,scale), material (TODO) and animation (if skeleton present) properties  of the mesh.  If the selected object has a skeleton and if that skeleton has animation ranges then this will list out those ranges and allow you to play any of them. you can play them at different speed and loop them if you so desire |
+| Sensors and Actuators | this allows you to add sensors and/or actuators to the mesh selected. see page on sensors and actuators for more details|
+| Properties | this allows you to check the transform (position,rotation,scale), material (TODO) and animation (if skeleton present) properties  of the mesh.  If the selected object has a skeleton and if that skeleton has animation ranges then this will list out those ranges and allow you to play any of them. you can play them at different speed and loop them if you so desire |
 |TODO: turn on SNAP| this would allow you to move or rotate object in SNAP mode with options to snap in local or world grid.|
 
 
