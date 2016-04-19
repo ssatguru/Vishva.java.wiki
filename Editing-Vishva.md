@@ -13,6 +13,8 @@ Press "F" to focus on the object to check it out in detail, as explained in the 
 
 Once you are done editing press "ESC" key to deselect the item.
 
+You can also select multiple items. To do this press the "Ctrl" key while right mouse clicking an object. Any object so selected will appear with a red outline around it. You can now perform various operations on these multi-selected items (Currently only one - Parent the Mesh as explained below). Press "Esc" to deselect all of them.
+
 While an object is selected you can perform various operations on it, as listed in the edit dialog box.
 
 Lets look at each of these operations.
