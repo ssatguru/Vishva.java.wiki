@@ -1,9 +1,9 @@
 
 This is pretty straightforward - download a zip file, unzip it and you are done.
 
-You get the zip file from Vishva's github site.
+You get the zip file from Vishva's github release site [https://github.com/ssatguru/Vishva/releases](https://github.com/ssatguru/Vishva/releases)
 
-Here is the link  for the zip file [https://github.com/ssatguru/Vishva/archive/v0.3.0.zip](https://github.com/ssatguru/Vishva/archive/v0.2.0.zip)
+Here is the link  for latest realse zip file [https://github.com/ssatguru/Vishva/archive/v0.4.0.zip](https://github.com/ssatguru/Vishva/archive/v0.4.0.zip)
 
 On unzipping you will see the following folder structure and files
 ```
