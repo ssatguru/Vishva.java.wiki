@@ -27,7 +27,9 @@ Lets look at each of these operations.
 |Remove parent | removes the parent of the selected mesh |
 |Remove Children | removes all children of the selected mesh |
 | Download mesh | you can download the selected mesh as a babylon file. You can then use this in a separate world if you so desire. Any changes you made to the mesh will be preserved in that file. (TODO: allow download with textures in a zip file ) |
-| Clone mesh | this will create a copy of the selected mesh.\\The new mesh will be slightly displaced from the original mesh. The edit control will now appear on the cloned mesh. The cloned mesh is assigned a new unique ID. If you have selected multiple meshes then each one of those will be cloned|
+| Clone mesh | this will create a copy of the selected mesh.
+
+The new mesh will be slightly displaced from the original mesh. The edit control will now appear on the cloned mesh. The cloned mesh is assigned a new unique ID. If you have selected multiple meshes then each one of those will be cloned|
 | Delete mesh |  this will dispose off the mesh. If you have selected multiple meshes then each one of those will be deleted|
 | Undo | this will undo any action performed using the edit control- in other words just move, rotate or scale. Cannot undo things like delete| 
 | Redo | this will redo any action performed using the edit control|
