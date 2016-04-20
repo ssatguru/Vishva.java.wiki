@@ -26,9 +26,9 @@ Zoom out to go back into third person view.
 
 You can, of course, move you avatar towards an object, maybe in the first person view, and check that object.
 
-A better way is to select an object and focus the camera on it.
+A better way is to select the object and then focus the camera on it.
 
-To select an object, right click the object you are interested in.
+To select an object, right click the object.
 
 When you do this three edit axes will appear on the object.
 
