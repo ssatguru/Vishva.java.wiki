@@ -13,7 +13,7 @@ Press "F" to focus on the object to check it out in detail, as explained in the 
 
 Once you are done editing press "ESC" key to deselect the item.
 
-You can also select multiple items. To do this press the "Ctrl" key while right mouse clicking an object. Any object so selected will appear with a red outline around it. You can now perform various operations on these multi-selected items (Currently only one - Parent the Mesh as explained below). Press "Esc" to deselect all of them.
+You can also select multiple items. To do this press the "Ctrl" key while right mouse clicking an object. Any object so selected will appear with a red outline around it. You can now perform various operations on these multi-selected items ( Parent the Mesh, Clone, Delete as explained below). Press "Esc" to deselect all of them.
 
 While an object is selected you can perform various operations on it, as listed in the edit dialog box.
 
@@ -27,8 +27,8 @@ Lets look at each of these operations.
 |Remove parent | removes the parent of the selected mesh |
 |Remove Children | removes all children of the selected mesh |
 | Download mesh | you can download the selected mesh as a babylon file. You can then use this in a separate world if you so desire. Any changes you made to the mesh will be preserved in that file. (TODO: allow download with textures in a zip file ) |
-| Clone mesh | this will create a copy of the selected mesh . The new mesh will be slightly displace from the original mesh. Th edit control will now appear on the cloned mesh. The cloned mesh is assigned a new unique ID|
-| Delete mesh |  this will dispose off the mesh|
+| Clone mesh | this will create a copy of the selected mesh . The new mesh will be slightly displace from the original mesh. Th edit control will now appear on the cloned mesh. The cloned mesh is assigned a new unique ID. If you have selected multiple meshes then each one of those will be cloned|
+| Delete mesh |  this will dispose off the mesh. If you have selected multiple meshes then each one of those will be deleted|
 | Undo | this will undo any action performed using the edit control- in other words just move, rotate or scale. Cannot undo things like delete| 
 | Redo | this will redo any action performed using the edit control|
 | switch to local /global axis | this will switch the   three edit control axis between local and global mode|
