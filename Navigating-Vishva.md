@@ -9,6 +9,7 @@ You move around in the world using your avatar. You use the standard "wasd" or a
 | s or down arrow  | move back    |
 | q                | strafe left  |
 | e                | strafe right |
+| space (press and release)| jump |
 
 While moving you can also use your mouse to turn your avatar. To do that press left mouse button and drag mouse left or right to turn your avatar left or right.
 
