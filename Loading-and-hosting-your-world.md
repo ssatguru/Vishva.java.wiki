@@ -111,7 +111,7 @@ You can also load it as an asset into an existing or empty world. See the page o
 
 ### hosting your world
 
-Lets save you have developed a world and want to show it on the internet.
+Lets say you have developed a world and want to show it on the internet.
 
 Just upload your "webapp" folder, with all the files and folder under it, to your web site and then provide a link to the "webapp/index.html" file.
 
