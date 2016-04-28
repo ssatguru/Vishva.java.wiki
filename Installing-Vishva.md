@@ -1,6 +1,6 @@
 __Note:__ If you just want to view a world, you do not have to install anything. Just go to the link provided to you. Vishva is browser based and does not need anything else. You only need to install this, if you want to create new worlds.
 
-This is pretty straightforward - download a zip file, unzip it and you are done.
+The install is pretty straightforward - download a zip file, unzip it and you are done.
 
 You get the zip file from Vishva's github release site [https://github.com/ssatguru/Vishva/releases](https://github.com/ssatguru/Vishva/releases)
 
