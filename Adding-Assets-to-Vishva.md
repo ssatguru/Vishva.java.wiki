@@ -66,7 +66,7 @@ You can add suitable files and folders under any of the other category folders
 
 We will cover these in a separate section (TODO)
 
-Now Lets take an example of how to add our own asset.
+Lets consider an example of adding an asset.
 
 Let say you have a 3D model of a tree in a Babylon file called "tree.babylon" and a diffuse texture file called
  "tree-diffuse.jpeg"
