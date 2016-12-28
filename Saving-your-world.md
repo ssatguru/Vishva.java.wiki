@@ -13,7 +13,7 @@ Few words about these world files
 
 These world files are just standard Babylon scene file with some additional Vishva specific data in them.
 Vishva serializes and stores all your sensors and actuators data in these files.
-Fortunately the Babylon engine only uses data it recognizes and ignores the rest.
+Because these are standard Babylon files they can be loaded directly by any other Babylon applications. Of course things like Vishva Sensors and Actuators will not work. The Babylon engine only uses data it recognizes and ignores the rest.
 Vishva when it loads the world, reads all its own data first and then passes the file to the engine for it, to do its own thing. 
 
 Secondly, Vishva modifies the texture path information in the file. Normally Babylon expects all the textures for a scene to be available in the same folder as your babylon scene file. Now in Vishva we add assets into the scene from different asset folders. All the asset textures are loaded from these asset folders. This means that when we save the the scene we would have to copy all the textures from various assets folder to the scene folder. Cumbersome ! and  duplication of textures.  To avoid this, before saving your scene, Vishva modifies the texture path information so that they point to your assets folder ! This makes it convenient but adds some limitations on how your world files are organized.
