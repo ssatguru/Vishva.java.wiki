@@ -3,7 +3,7 @@ You can save your world anytime by clicking the "save" button in the menu.
 As we have mentioned before, in Vishva there are no server components,every thing runs in the browser.
 Because the browser does not have access to your disk it cannot save anything to the disk.
 
-Instead it provides a link to you to download your world file and lets you decide where and how you want to save them.
+Instead it provides a link to download your world file and lets you decide where and how you want to save them.
 
 You would normally right click the link and do a save as.
 
