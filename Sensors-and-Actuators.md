@@ -1,7 +1,7 @@
 ### about
 Sensors and Actuators provide a quick and easy way to add behaviors to your scene without doing any coding.
 
-You can attach sensor and actuators to any object and you can attach multiple sensors and actuators to an object.
+You can attach one or more sensor and/or actuators to any object.
 
 Sensors make objects sensitive to certain events or happenings in the world and emit a signal ( a signal is any arbitrary string) when those events or happenings happens.
 
